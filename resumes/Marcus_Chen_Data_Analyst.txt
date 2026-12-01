@@ -1,0 +1,38 @@
+================================================================================
+MARCUS CHEN
+Senior Data Analyst | Business Intelligence & SQL Specialist
+Seattle, WA | marcus.chen@example.com | (206) 555-0148 | linkedin.com/in/marcuschen-data
+================================================================================
+
+SUMMARY
+Analytical and detail-oriented Senior Data Analyst with 5+ years of experience
+transforming complex datasets into actionable business strategies using SQL,
+Python, Tableau, and Snowflake.
+
+EXPERIENCE
+Senior Data Analyst — NorthStar Retail Group (Seattle, WA)
+May 2023 – Present
+* Built automated executive KPI dashboards in Tableau tracking $450M+ in annual
+  e-commerce revenue, reducing weekly reporting turnaround by 85%.
+* Designed customer churn propensity models in Python (scikit-learn), identifying
+  at-risk segments and saving an estimated $1.8M in recurring revenue.
+* Partnered with supply chain teams to optimize inventory forecasting queries in
+  Snowflake, lowering stockout rates by 14%.
+
+Data Analyst — Cascade Health Systems (Bellevue, WA)
+Aug 2020 – Apr 2023
+* Queried and cleaned multi-million-row patient operations datasets using PostgreSQL
+  and dbt to streamline clinic scheduling efficiency.
+* Conducted A/B test evaluations for patient portal onboarding flows, resulting in
+  a 19% increase in digital check-in completion.
+
+EDUCATION
+M.S. in Business Analytics — University of Washington (2020)
+B.S. in Statistics — University of California, Davis (2018)
+
+SKILLS
+Languages & Querying: SQL (PostgreSQL, Snowflake, BigQuery), Python (Pandas, NumPy,
+                      scikit-learn), R
+BI & Visualization:   Tableau, Power BI, Looker
+Data Engineering:     dbt, Apache Airflow, Git, Excel (VBA, Pivot Tables)
+================================================================================

@@ -1,0 +1,61 @@
+================================================================================
+ROHAN DESHMUKH
+Senior Cybersecurity & SOC Analyst | Cloud Security & Threat Intelligence
+================================================================================
+Location: Hyderabad, Telangana, India
+Phone:    +91 98234 77190
+Email:    rohan.deshmukh.sec@example.com
+LinkedIn: linkedin.com/in/rohandeshmukh-sec
+GitHub:   github.com/rdeshmukh-infosec
+
+--------------------------------------------------------------------------------
+PROFESSIONAL SUMMARY
+--------------------------------------------------------------------------------
+Detail-oriented Senior Cybersecurity Analyst with 6+ years of experience in
+Security Operations Center (SOC) incident response, threat hunting, vulnerability
+management, and AWS cloud security hardening. Proven track record of reducing
+Mean Time to Respond (MTTR) by 48% through SOAR automation and defending
+enterprise infrastructure against ransomware and zero-day exploits.
+
+--------------------------------------------------------------------------------
+WORK EXPERIENCE
+--------------------------------------------------------------------------------
+Senior Cybersecurity Analyst
+AegisCloud Security Services | Hyderabad, India
+April 2022 – Present
+* Led Tier-3 incident response and forensic investigations across hybrid AWS and
+  on-premise environments supporting 15,000+ corporate endpoints.
+* Engineered automated incident triage playbooks in Splunk SOAR and Python,
+  cutting alert investigation time by 48% and reducing false positives by 35%.
+* Conducted quarterly cloud posture assessments and IAM least-privilege audits,
+  remediating 120+ high-severity misconfigurations across AWS S3, EC2, and IAM.
+
+Information Security Analyst
+SecureNet FinTech Solutions | Pune, India
+July 2019 – March 2022
+* Monitored SIEM alerts (Splunk & Microsoft Sentinel), performed malware static/dynamic
+  analysis, and authored threat intelligence briefings for executive leadership.
+* Coordinated bi-weekly vulnerability scans using Tenable Nessus and Qualys,
+  partnering with DevOps teams to patch critical CVEs within 72-hour SLAs.
+* Designed and led company-wide phishing simulation campaigns that lowered
+  employee click-through rates from 18% to 3.4% over 12 months.
+
+--------------------------------------------------------------------------------
+TECHNICAL SKILLS & SECURITY TOOLS
+--------------------------------------------------------------------------------
+* SIEM & SOAR:          Splunk Enterprise Security, Microsoft Sentinel, Splunk SOAR, QRadar
+* Cloud & Endpoint:     AWS Security Hub, GuardDuty, CrowdStrike Falcon, Microsoft Defender
+* Vulnerability & Pen:  Tenable Nessus, Qualys, Burp Suite, Nmap, Metasploit, Wireshark
+* Scripting & Frameworks: Python, PowerShell, Bash, MITRE ATT&CK, NIST CSF, ISO 27001
+
+--------------------------------------------------------------------------------
+EDUCATION & CERTIFICATIONS
+--------------------------------------------------------------------------------
+Bachelor of Engineering (B.E.) in Information Technology
+Pune Institute of Computer Technology (PICT) | 2015 – 2019
+
+Certifications:
+* Certified Information Systems Security Professional (CISSP) – ISC2
+* Certified Ethical Hacker (CEH) – EC-Council
+* AWS Certified Security – Specialty
+================================================================================

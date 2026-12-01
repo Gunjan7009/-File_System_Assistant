@@ -1,0 +1,14 @@
+Summary for Aarav Mehta:
+Role: Software Engineer | Backend Developer
+Experience: 3.5 years
+Key Skills: Java, Spring Boot, REST APIs, Microservices, PostgreSQL, Redis, MongoDB, Docker, AWS (EC2, S3), Git, JUnit, Maven.
+
+Professional Experience:
+- BlueOak Technologies (Jun 2023 – Present): Software Engineer. Developed 12+ REST endpoints for an order-management platform, improved API response time by 28% using SQL optimization and Redis, and maintained 85% test coverage.
+- Northstar Digital (Jan 2022 – May 2023): Associate Software Developer. Implemented backend modules for customer onboarding and optimized PostgreSQL queries, reducing query times by 20%.
+
+Education:
+- B.E. in Computer Engineering, Savitribai Phule Pune University (2021), CGPA: 8.2/10.
+
+Projects:
+- Inventory Service: A Spring Boot service featuring role-based access, PostgreSQL persistence, Docker setup, and Swagger documentation.

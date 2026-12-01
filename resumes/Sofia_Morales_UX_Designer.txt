@@ -1,0 +1,37 @@
+================================================================================
+SOFIA MORALES
+Senior UX/UI & Product Designer
+Toronto, ON | sofia.morales@example.com | (416) 555-0189 | sofiamorales.design
+================================================================================
+
+SUMMARY
+Human-centered Senior UX/UI Designer with 6 years of experience crafting
+accessible design systems, interactive prototypes, and mobile/web interfaces
+for SaaS and consumer health applications.
+
+EXPERIENCE
+Senior Product Designer — PulseHealth Digital (Toronto, ON)
+Sep 2022 – Present
+* Led end-to-end UX research, wireframing, and high-fidelity UI design for a
+  telehealth mobile app rated 4.8 stars across 90K+ iOS and Android reviews.
+* Architected a multi-brand Figma component library adhering to WCAG 2.1 AA
+  accessibility standards, accelerating design-to-dev handoff by 40%.
+* Conducted 35+ moderated usability testing sessions to validate patient
+  appointment booking and prescription refill journeys.
+
+UX/UI Designer — MapleLeaf Creative Studio (Toronto, ON)
+May 2020 – Aug 2022
+* Designed responsive web applications and e-commerce storefronts for 12+
+  North American retail and fintech clients.
+* Collaborated with front-end developers to audit CSS/React implementations
+  and maintain visual consistency across breakpoints.
+
+EDUCATION
+Bachelor of Design (BDes) in Interaction Design — OCAD University (2020)
+
+SKILLS & TOOLS
+Design & Prototyping: Figma, Sketch, Adobe XD, Principle, Webflow
+Research & Testing:   Usability Testing, User Interviews, Journey Mapping,
+                      Information Architecture, WCAG Accessibility
+Handoff & Basics:     Design Tokens, Zeplin, HTML5, CSS3, Basic React
+================================================================================
